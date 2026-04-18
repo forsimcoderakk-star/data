@@ -1,0 +1,6 @@
+debtor_id,debt_id,balance,segment
+101,D-001,5000,Consumer
+102,D-002,12500,SME
+103,D-003,45000,Mortgage
+104,D-004,2100,Consumer
+105,D-005,89000,Mortgage
